@@ -35,3 +35,27 @@ a {
     background-color: #1F2937;
     display: flex;
 }
+
+.hero-main {
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+}
+
+.hero-sub {
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+button {
+    background-color:#3882F6;
+    color:#E5E7EB;
+    font-size: 18px;
+    border-style: none;
+    border-radius: 6px;
+    padding: 6px 30px;
+}
+
+img {
+    border: 5px solid black; /* Just to better see where placeholder img is*/
+}
