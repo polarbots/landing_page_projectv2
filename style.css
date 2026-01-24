@@ -3,6 +3,11 @@ body {
     margin: 0%;
 }
 
+.content {
+    display: flex;
+    flex-direction: column;
+}
+
 .header {
     background-color: #1F2937;
     color: #E5E7EB;
@@ -67,6 +72,40 @@ button {
     padding: 6px 30px;
 }
 
-img {
+.hero-img {
     border: 5px solid black; /* Just to better see where placeholder img is*/
+}
+
+.pane-header{
+    font-size: 36px;
+    font-weight: 900;
+    color: #1F2937;
+    text-align: center;
+    padding: 30px 0px ;
+}
+
+.panes {
+    padding: 48px 250px;
+    margin-bottom: 60px;
+    display: flex;
+    justify-content: space-around;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.pane {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.pane-img {
+    border: 5px solid #3882F6;
+    border-radius: 25px;
+}
+
+.pane div {
+    width: 200px;
+    text-align: center;
 }
