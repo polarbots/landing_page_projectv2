@@ -88,7 +88,7 @@ button {
     padding: 48px 250px;
     margin-bottom: 60px;
     display: flex;
-    justify-content: space-between;
+    justify-content: space-around;
     gap: 16px;
     flex-wrap: wrap;
 }
@@ -130,4 +130,28 @@ button {
     font-weight: 600;
     align-self: end;
     padding: 0px 30px 60px 0px;
+}
+
+.calltoaction {
+    background-color: #3882F6;
+    color: #E5E7EB;
+    margin: 108px 180px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.cta-text {
+    padding: 36px 12px 36px 12px;
+}
+
+.cta-text-main {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.calltoaction button {
+    height: 40px;
+    border: 2px solid #E5E7EB;
+    align-self: center;
 }
