@@ -88,7 +88,7 @@ button {
     padding: 48px 250px;
     margin-bottom: 60px;
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
     gap: 16px;
     flex-wrap: wrap;
 }
@@ -98,6 +98,7 @@ button {
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    gap: 10px;
 }
 
 .pane-img {
@@ -108,4 +109,25 @@ button {
 .pane div {
     width: 200px;
     text-align: center;
+}
+
+.quote {
+    background-color: #E5E7EB;
+    padding: 48px 250px;
+    display: flex;
+    flex-direction: column;
+}
+
+.quote-text {
+    font-size: 36px;
+    font-weight: 300;
+    color: #1F2937;
+    padding: 60px 25px 0px 25px
+}
+
+.quote-author {
+    font-size: 24px;
+    font-weight: 600;
+    align-self: end;
+    padding: 0px 30px 60px 0px;
 }
