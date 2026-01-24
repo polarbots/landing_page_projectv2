@@ -150,8 +150,20 @@ button {
     font-weight: bold;
 }
 
+.cta-text-sub {
+    font-size: 18px;
+}
+
 .calltoaction button {
     height: 40px;
     border: 2px solid #E5E7EB;
     align-self: center;
+}
+
+.footer {
+    background-color: #1F2937;
+    color: #E5E7EB;
+    text-align: center;
+    font-size: 18px;
+    padding: 36px 0px 36px 0px;
 }
